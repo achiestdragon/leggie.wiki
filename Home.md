@@ -1,5 +1,5 @@
 # Welcome to the leggie wiki!
 
-(https://drive.google.com/file/d/1JOmX1tFKtqB2a8Q7nXeF4LjW7pb6mfzs/view?usp=sharing)
+![pic1](https://lh3.googleusercontent.com/-5JN2nPmkK0I/WoS32gn13_I/AAAAAAAABls/yhc50X_s0GkQThyo7ScWCl8HOlUzFeV-QCL0BGAs/w530-d-h298-n-rw/20180210_155444.jpeg)
 
 code first, docs next, wiki todo:- sometime later 
